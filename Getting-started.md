@@ -1,4 +1,4 @@
-# Getting started with OpenEmbedded/Yocto on the UDOO Boards
+# OpenEmbedded/Yocto on the UDOO Boards
 
 This ASCII Cinema displays the basic set-up and layer configuration
  
