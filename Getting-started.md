@@ -77,4 +77,11 @@ A image with ``X11`` or ``Wayland``. This will build a image with X11. This may 
 PACKAGE_CLASSES ?= "package_ipk"
 ```
 
+# Building the command line image
+When everything was set-up right the image will start to build. This may take some hours depending on the CPU power your build host does provide.
 
+```
+MACHINE=udooneo bitbake udoo-image-full-cmdline
+```
+
+To build for another machine you have to provide another ``MACHINE`` export, or edit the ``conf/local.conf``
