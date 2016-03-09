@@ -75,6 +75,6 @@ A image with ``X11`` or ``Wayland``. This will build a image with X11. This may 
 
 ```
 PACKAGE_CLASSES ?= "package_ipk"
-``
+```
 
 
