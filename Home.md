@@ -1,6 +1,7 @@
 # Table of Content
 
 - [[Getting started with Yocto on UDOO boards|Getting-started]]
+- [[Save some disk space during builds|save-disk-space]]
 
 # Available Machines
 
