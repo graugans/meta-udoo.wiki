@@ -1,0 +1,30 @@
+If you are interested in Qt5 support for your image it is recommended to read [Qt for Embedded Linux first](http://doc.qt.io/qt-5/embedded-linux.html). I have tested Qt5 support on both the Neo and the Quad/Dual family without X11/Wayland.Instead of X11/Wayland we do use EGLFS support. This tutorial is based on the Qt5 on wandboard tutorial
+
+Clone the meta-qt5 layer into your source dir
+```
+$ cd ${BSPDIR}/sources/
+$ git clone -b jethro https://github.com/meta-qt5/meta-qt5.git
+```
+## Prepare your build environment
+
+```
+$ source ./setup-environment build
+```
+## Add the Qt5 Layer to your con/bblayers.conf file
+```
+[...]
+${BSPDIR}/sources/meta-qt5 \
+${BSPDIR}/sources/meta-openembedded/meta-ruby \
+[...]
+```   
+ Modify the conf/local.conf for EGLFS accelerated Framebuffer only
+```
+[...]
+DISTRO_FEATURES_remove = "x11 wayland"
+[...]
+```
+Build the Qt5 image
+
+```
+$ MACHINE=udoneo bitbake udoo-image-full-cmdline
+```
