@@ -16,13 +16,16 @@ Index: build/conf/bblayers.conf
 ===================================================================
 --- build.orig/conf/bblayers.conf
 +++ build/conf/bblayers.conf
-@@ -16,5 +16,9 @@ BBLAYERS = " \
+@@ -13,8 +13,12 @@ BBLAYERS = " \
+   ${BSPDIR}/sources/meta-openembedded/meta-python \
+   ${BSPDIR}/sources/meta-openembedded/meta-networking \
+   \
++  ${BSPDIR}/sources/meta-qt5 \
++  ${BSPDIR}/sources/meta-openembedded/meta-ruby \
++  \
    ${BSPDIR}/sources/meta-fsl-arm \
    ${BSPDIR}/sources/meta-fsl-arm-extra \
    ${BSPDIR}/sources/meta-fsl-demos \
-+  \
-+  ${BSPDIR}/sources/meta-qt5 \
-+  ${BSPDIR}/sources/meta-openembedded/meta-ruby \
 +  \
    ${BSPDIR}/sources/meta-udoo \
  "
