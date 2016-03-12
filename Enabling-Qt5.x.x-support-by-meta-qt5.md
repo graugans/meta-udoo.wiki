@@ -12,10 +12,20 @@ $ source ./setup-environment build
 ```
 ## Add the Qt5 Layer to your con/bblayers.conf file
 ```
-[...]
-${BSPDIR}/sources/meta-qt5 \
-${BSPDIR}/sources/meta-openembedded/meta-ruby \
-[...]
+Index: build/conf/bblayers.conf
+===================================================================
+--- build.orig/conf/bblayers.conf
++++ build/conf/bblayers.conf
+@@ -16,5 +16,9 @@ BBLAYERS = " \
+   ${BSPDIR}/sources/meta-fsl-arm \
+   ${BSPDIR}/sources/meta-fsl-arm-extra \
+   ${BSPDIR}/sources/meta-fsl-demos \
++  \
++  ${BSPDIR}/sources/meta-qt5 \
++  ${BSPDIR}/sources/meta-openembedded/meta-ruby \
++  \
+   ${BSPDIR}/sources/meta-udoo \
+ "
 ```   
  Modify the conf/local.conf for EGLFS accelerated Framebuffer only
 ```
