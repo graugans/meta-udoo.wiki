@@ -2,7 +2,7 @@
 
 - [[Getting started with Yocto on UDOO boards|Getting-started]]
 - [[Save some disk space during builds|save-disk-space]]
-- [[Qt5.x Builds|Qt5-support]]
+- [[Qt5.x Builds|Enabling-Qt5.x.x-support-by-meta-qt5]]
 
 # Available Machines
 
