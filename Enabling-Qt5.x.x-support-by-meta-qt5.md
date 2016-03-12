@@ -1,4 +1,4 @@
-If you are interested in Qt5 support for your image it is recommended to read [Qt for Embedded Linux first](http://doc.qt.io/qt-5/embedded-linux.html). I have tested Qt5 support on both the Neo and the Quad/Dual family without X11/Wayland.Instead of X11/Wayland we do use EGLFS support. This tutorial is based on the Qt5 on wandboard tutorial
+If you are interested in Qt5 support for your image it is recommended to read [Qt for Embedded Linux first](http://doc.qt.io/qt-5/embedded-linux.html). I have tested Qt5 support on both the Neo and the Quad/Dual family without X11/Wayland.Instead of X11/Wayland we do use EGLFS support. This tutorial is based on the [Qt5 on wandboard tutorial](http://wiki.wandboard.org/index.php/Building_Qt5_using_yocto_on_Wandboard)
 
 Clone the meta-qt5 layer into your source dir
 ```
