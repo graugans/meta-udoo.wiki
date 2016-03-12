@@ -39,5 +39,5 @@ DISTRO_FEATURES_remove = "x11 wayland"
 Build the Qt5 image
 
 ```
-$ MACHINE=udoneo bitbake udoo-image-full-cmdline
+$ MACHINE=udoneo bitbake udoo-image-qt5
 ```
