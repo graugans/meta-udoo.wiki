@@ -71,7 +71,7 @@ Valid chip addresses: 00 48 60
 
 ## Accessing i2c from Linux
 
-From Linux the latest Yocto builds based on meta-udoo do provide the i2c-tools in the ``udoo-full-cmdline-image``
+From Linux the latest Yocto builds based on meta-udoo do provide the i2c-tools in the ``udoo-image-full-cmdline``
 
 
 Again probe for the PMIC (0x08), the 'UU' indicates there is a device but it is used by a driver.
