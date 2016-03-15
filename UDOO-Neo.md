@@ -133,5 +133,7 @@ You may want to directly talk to the sensors connected to the board and not thro
 
 ```
 root@udooneo:~# echo "blacklist lm75" > /etc/modprobe.d/blacklist-bricks.conf
-root@udooneo:~# echo "blacklist mpl3115" >> /etc/modprobe.d/blacklist-bricks.conf                                                                                                   root@udooneo:~# echo "blacklist fxas2100x" >> /etc/modprobe.d/blacklist-bricks.conf                                                                                                   root@udooneo:~# echo "blacklist fxos8700" >> /etc/modprobe.d/blacklist-bricks.conf   
+root@udooneo:~# echo "blacklist mpl3115" >> /etc/modprobe.d/blacklist-bricks.conf
+root@udooneo:~# echo "blacklist fxas2100x" >> /etc/modprobe.d/blacklist-bricks.conf
+root@udooneo:~# echo "blacklist fxos8700" >> /etc/modprobe.d/blacklist-bricks.conf   
 ```
