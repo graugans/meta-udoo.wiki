@@ -38,3 +38,18 @@ i2c reset - re-init the I2C Controller
 i2c speed [speed] - show or set I2C bus speed
 ```
 
+### Probing for devices
+
+Before you can probe for devices you have to select the bus
+
+* 0 -> I2C1
+* 1 -> I2C2
+* 2 -> I2C3
+
+Scanning for the PMIC
+```
+=> i2c dev 0
+Setting bus to 0
+=> i2c probe
+Valid chip addresses: 08
+```
