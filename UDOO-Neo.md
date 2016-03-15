@@ -2,14 +2,21 @@
 
 ## Available I2C busses
 ### I2C1 
-- Connected to the Power management integrated circuit (PMIC) [MC32PF3000A3EP](http://cache.nxp.com/files/analog/doc/data_sheet/PF3000.pdf)
+- (0x08) Connected to the Power management integrated circuit (PMIC) [MC32PF3000A3EP](http://cache.nxp.com/files/analog/doc/data_sheet/PF3000.pdf)
 - Connected to CN3 (LVDS)
 - Connected to J11 (JTAG)
 
 
 ### I2C2
-- 
-The I2C interface number 2 is dedicated to the BRICKS connector.
+- The I2C interface number 2 is dedicated to the BRICKS connector.
+
+### I2C3
+- Connected to the HDMI Connector for EDID EEPROM
+
+### I2C4
+- (0x20) Connected to the on board 3-Axis Digital Angular Rate
+Gyroscope [FXAS21002CQR1](http://www.nxp.com/files/sensors/doc/data_sheet/FXAS21002.pdf)
+- (0x1E) Connected to the on board  6-Axis Sensor with Integrated Linear Accelerometer and Magnetometer [FXOS8700CQ](https://developer.mbed.org/media/uploads/GregC/fxos8700cq_ds_rev6.pdf)
 
 ## Accessing i2c from U-boot
 
