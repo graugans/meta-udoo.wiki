@@ -4,6 +4,8 @@
 - [[Save some disk space during builds|Save-some-disk-space-during-builds]]
 - [[Qt5.x Builds|Enabling-Qt5.x.x-support-by-meta-qt5]]
 - [[KIT LCD 7" - Touch for NEO/Quad/Dual |KIT-LCD-7"---Touch-for-NEO-Quad-Dual]]
+- [[UDOO Neo|UDOO-Neo]]
+
 
 # Available Machines
 
