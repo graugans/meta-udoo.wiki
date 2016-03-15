@@ -11,7 +11,7 @@
 - The I2C interface number 2 is dedicated to the BRICKS connector.
 
 ### I2C3
-- Connected to the HDMI Connector for EDID EEPROM
+- (0x70 HDMI i2C EDID / 0x34 HDMI CEC) Connected to the [TDA19988](http://www.mouser.com/catalog/specsheets/NXP_TDA19988.pdf) HDMI Transmitter
 
 ### I2C4
 - (0x20) Connected to the on board 3-Axis Digital Angular Rate
