@@ -53,3 +53,11 @@ Setting bus to 0
 => i2c probe
 Valid chip addresses: 08
 ```
+Scanning for the *connected* Bricks
+
+```
+=> i2c dev 1
+Setting bus to 1
+=> i2c probe
+Valid chip addresses: 00 48 60
+```
