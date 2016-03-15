@@ -128,3 +128,10 @@ root@udooneo:~# i2cdetect -y  1
 70: -- -- -- -- -- -- -- --
 ```
 
+# Raw Sensor access
+You may want to directly talk to the sensors connected to the board and not through the driver layer. This can be achieved by balcklisting the drivers
+
+```
+root@udooneo:~# echo "blacklist lm75" > /etc/modprobe.d/blacklist-bricks.conf
+root@udooneo:~# echo "blacklist mpl3115" >> /etc/modprobe.d/blacklist-bricks.conf                                                                                                   root@udooneo:~# echo "blacklist fxas2100x" >> /etc/modprobe.d/blacklist-bricks.conf                                                                                                   root@udooneo:~# echo "blacklist fxos8700" >> /etc/modprobe.d/blacklist-bricks.conf   
+```
