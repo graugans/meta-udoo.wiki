@@ -105,3 +105,26 @@ i2cdetect -y 1
 60: UU -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
 70: -- -- -- -- -- -- -- --                         
 ```
+You may wonder why the temp sensor (0x48) is not used by the driver. This is because we have to enable the driver first:
+
+```
+sudo sh -c 'echo lm75 0x48 > /sys/class/i2c-dev/i2c-1/device/new_device'
+[   64.008744] cfg80211: Verifying active interfaces after reg change
+[   81.405664] i2c i2c-1: new_device: Instantiated device lm75 at 0x48
+[   81.423154] lm75 1-0048: hwmon0: sensor 'lm75'
+```
+After this the temperature sensor is blocked by the driver
+
+```
+root@udooneo:~# i2cdetect -y  1
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+40: -- -- -- -- -- -- -- -- UU -- -- -- -- -- -- -- 
+50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+60: UU -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+70: -- -- -- -- -- -- -- --
+```
+
