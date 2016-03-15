@@ -2,7 +2,10 @@
 
 ## Available I2C busses
 
-![](https://raw.githubusercontent.com/UDOOboard/Neo-Docs/master/img/gionji/DOCS_i2c_channels.JPG)
+![Source UDOO Docs](https://raw.githubusercontent.com/UDOOboard/Neo-Docs/master/img/gionji/DOCS_i2c_channels.JPG)
+
+For more details on PIN out and options check the [UDOO Docs](http://www.udoo.org/docs-neo/Hardware_&_Accessories/I2C_bus.html)
+
 ### I2C1 
 - (0x08) Connected to the Power management integrated circuit (PMIC) [MC32PF3000A3EP](http://cache.nxp.com/files/analog/doc/data_sheet/PF3000.pdf)
 - Connected to CN3 (LVDS)
