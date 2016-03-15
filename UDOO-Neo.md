@@ -1,5 +1,14 @@
 # I2C on UDOO Neo
 
+## Available I2C busses
+### I2C1 
+- Connected to the Power management integrated circuit (PMIC) [MC32PF3000A3EP](http://cache.nxp.com/files/analog/doc/data_sheet/PF3000.pdf)
+- Connected to CN3 (LVDS)
+- Connected to J11 (JTAG)
+
+
+### I2C2
+- 
 The I2C interface number 2 is dedicated to the BRICKS connector.
 
 ## Accessing i2c from U-boot
