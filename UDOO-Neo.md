@@ -8,7 +8,7 @@
 
 
 ### I2C2
-- The I2C interface number 2 is dedicated to the BRICKS connector.
+- The I2C interface number 2 is dedicated to the [BRICKS](http://www.udoo.org/docs-neo/Hardware_&_Accessories/Bricks_snap_in_sensors.html) connector.
 
 ### I2C3
 - (0x70 HDMI i2C EDID / 0x34 HDMI CEC) Connected to the [TDA19988](http://www.mouser.com/catalog/specsheets/NXP_TDA19988.pdf) HDMI Transmitter
