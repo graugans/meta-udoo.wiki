@@ -1,4 +1,7 @@
-# I2C on UDOO Neo
+# CAN
+![CAN PINOut Source UDOO Schematics](https://raw.githubusercontent.com/wiki/graugans/meta-udoo/img/UDOONeoCAN.png)
+
+# I2C
 
 ## Available I2C busses
 
