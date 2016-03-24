@@ -41,3 +41,11 @@ Build the Qt5 image
 ```
 $ MACHINE=udooneo bitbake udoo-image-qt5
 ```
+
+# Using Qt5.6 with the master branch 
+If you are planning to use Qt5.6 with it is recommended to use the ``jansa/master-5.6`` branch.
+ 
+```
+$ cd ${BSPDIR}/sources/
+git clone -b jansa/master-5.6 https://github.com/meta-qt5/meta-qt5/tree/jansa/master-5.6
+```
