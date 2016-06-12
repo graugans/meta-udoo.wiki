@@ -20,7 +20,7 @@ This will download all required layers needed to build Yocto for the UDOO boards
 ```
 $ mkdir udoo-community-bsp
 $ cd udoo-community-bsp
-$ repo init -u https://github.com/graugans/fsl-community-bsp-platform -b jethro
+$ repo init -u https://github.com/graugans/fsl-community-bsp-platform -b krogoth
 $ repo sync
 ```
 
@@ -42,7 +42,7 @@ $ MACHINE=udooneo source ./setup-environment build
 
 # Fix the layer set-up
 
-Three layers have to be added to the ``conf/bblayer.conf``file
+Three layers have to be added to the ``conf/bblayers.conf``file
 
 ```
 --- fsl-udoo-community-bsp.orig/build/conf/bblayers.conf
